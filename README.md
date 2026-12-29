@@ -209,3 +209,13 @@ Copyright © 2026 Deonte Watts. Released under the [MIT License](LICENSE).
 **Built with security-first principles · Production-ready scaffold**
 
 </div>
+
+
+## Consolidation update (December 29, 2026)
+
+Merged into this repository, preserving full history:
+
+- tools/mise-brigade-de-repo/ from DeontewattsV1/mise-brigade-de-repo main.
+- tools/mise-salt-shakers/ from DeontewattsV1/mise-salt-shakers main.
+
+Side branches with commits not on those default branches were left on the source repositories and were not copied here. Workflows under these folders do not run automatically.
